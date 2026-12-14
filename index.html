@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./progress.js" defer></script>
+    <script type="module" src="./script.js" defer></script>
+    <title>Progress</title>
+  </head>
+  <body>
+    <div class="flex-container">
+      <div id="progress-container" class="progress-container"></div>
+      <div class="manage-container">
+        <div class="control">
+          <input
+            class="input-class"
+            type="number"
+            id="value"
+            min="0"
+            max="100"
+          />
+          <span>Value</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="animate" class="switch-input" />
+          <span class="switch-slider"></span>
+          Animate
+        </label>
+        <label class="switch">
+          <input type="checkbox" id="hide" class="switch-input" />
+          <span class="switch-slider"></span>
+          Hide
+        </label>
+      </div>
+    </div>
+  </body>
+</html>
