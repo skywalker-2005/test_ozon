@@ -15,15 +15,15 @@ body {
 }
 
 .progress-svg {
-  width: 150px;
-  height: 150px;
+  width: var(--size, 150px);
+  height: var(--size, 150px);
   display: block;
 }
 
 .progress-track,
 .progress-arc {
   fill: none;
-  stroke-width: 10;
+  stroke-width: var(--stroke-width, 10);
 }
 
 .progress-track {
@@ -31,10 +31,13 @@ body {
 }
 
 .progress-arc {
-  stroke: #3b82f6;
+  stroke: #0b57ff;
 
-  stroke-dasharray: 314.159;
-  stroke-dashoffset: calc(314.159 - 314.159 * var(--p) / 100);
+  stroke-dasharray: var(--circumference, 314.159);
+  stroke-dashoffset: calc(
+    var(--circumference, 314.159) - var(--circumference, 314.159) *
+      var(--p, 0) / 100
+  );
 
   transform: rotate(-90deg);
   transform-origin: center;
@@ -51,12 +54,12 @@ body {
 .control {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 25px;
 }
 
 .input-class {
   border-radius: 20px;
-  width: 54px;
+  width: 52px;
   height: 28px;
   padding: 0;
   border: 2px solid #000;
@@ -78,8 +81,7 @@ body {
 .switch {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  cursor: pointer;
+  gap: 25px;
 }
 
 .switch-input {
@@ -92,6 +94,7 @@ body {
   background: #dde5ea;
   border-radius: 999px;
   position: relative;
+  cursor: pointer;
 }
 
 .switch-slider::before {

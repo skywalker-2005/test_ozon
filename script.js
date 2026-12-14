@@ -5,7 +5,10 @@ const valueInput = document.getElementById("value");
 const animateInput = document.getElementById("animate");
 const hideInput = document.getElementById("hide");
 
-const progress = new ProgressBar(progressContainer);
+const progress = new ProgressBar(progressContainer, {
+  size: 150,
+  strokeWidth: 14,
+});
 
 valueInput.addEventListener("input", (e) => {
   const cleanCount = e.target.value.replace(/\D/g, "").slice(0, 3);
